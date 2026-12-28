@@ -11,6 +11,9 @@ sudo apt update && sudo apt install -y \
     i3lock \
     lsof \
     neovim \
+    lldb-21 \
+    build-essential \
+    unzip \
     python3-venv \
     rofi \
     maim \
@@ -28,6 +31,7 @@ sudo apt update && sudo apt install -y \
     playerctl
 
 cd "$(dirname "$(readlink -f "$0")")"
+./nvim/install.sh
 # --no-folding links individual files rather than whole directories, so shared
 # dirs like ~/.local/bin and ~/.tmux stay real and their other contents (TPM
 # plugins, Neovim runtime files, unrelated binaries) never land in this repo.
